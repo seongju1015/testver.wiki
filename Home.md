@@ -7,4 +7,4 @@
 2. 기능 구현
 
 # 👊 협업
-1. 개발일지
+1. [개발일지](https://github.com/seongju1015/testver/wiki/개발-일지)
